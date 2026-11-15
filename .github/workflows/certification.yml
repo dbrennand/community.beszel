@@ -1,0 +1,20 @@
+---
+name: Test tox-ansible certification checker
+
+on:
+  push:
+    branches: [test/tox-ansible-certification]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: certification-tox-ansible-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  certification:
+    uses: dbrennand/partner-certification-checker/.github/workflows/certification-reusable.yml@c126036cf084728fc482ff7c48fb78fcd1946bc6 # tox-ansible test commit
+    with:
+      ansible-core-version: "2.20.0"
