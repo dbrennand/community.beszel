@@ -15,6 +15,6 @@ concurrency:
 
 jobs:
   certification:
-    uses: dbrennand/partner-certification-checker/.github/workflows/certification-reusable.yml@c126036cf084728fc482ff7c48fb78fcd1946bc6 # tox-ansible test commit
+    uses: dbrennand/partner-certification-checker/.github/workflows/certification-reusable.yml@c126036cf084728fc482ff7c48fb78fcd1946bc6
     with:
       ansible-core-version: "2.20.0"
